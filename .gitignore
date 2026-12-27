@@ -1,0 +1,7 @@
+/.vs/
+/dist/
+/node_modules/
+/.codex/
+/reference/original/
+npm-debug.log
+yarn-error.log

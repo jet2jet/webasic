@@ -1,0 +1,53 @@
+{
+  "name": "webasic",
+  "version": "0.100.0",
+  "engines": {
+    "node": ">=26.15.1",
+    "npm": ">=11.21.3"
+  },
+  "author": "jet",
+  "license": "BSD-3-Clause",
+  "homepage": "https://www.pg-fl.jp/webasic/",
+  "keywords": [
+    "basic",
+    "browser",
+    "playground"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jet2jet/webasic.git"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/jet2jet"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"src/**/*.test.mts\"",
+    "build:dev": "webpack --config ./config/webpack.config.mjs",
+    "build:minified": "webpack --config ./config/webpack.config.mjs --env minified",
+    "lint": "npm run lint:eslint && npm run lint:prettier",
+    "lint:fix": "npm run lint:eslint:fix && npm run lint:prettier:fix",
+    "lint:eslint": "eslint -c eslint.config.mjs .",
+    "lint:eslint:fix": "eslint -c eslint.config.mjs --fix .",
+    "lint:prettier": "prettier --config .prettierrc.json --check \"*.{js,mjs,cjs,ts,mts,cts,json,md}\"",
+    "lint:prettier:fix": "prettier --config .prettierrc.json --write \"*.{js,mjs,cjs,ts,mts,cts,json,md}\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "@typescript-eslint/parser": "^8.77.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-import-x": "^4.20.4",
+    "eslint-plugin-promise": "^7.3.0",
+    "neostandard": "^0.14.2",
+    "prettier": "^3.10.3",
+    "terser-webpack-plugin": "^5.6.1",
+    "ts-loader": "^9.6.2",
+    "typescript": "~6.0.3",
+    "webpack": "^5.114.4",
+    "webpack-cli": "^7.3.3"
+  }
+}

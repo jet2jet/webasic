@@ -1,0 +1,96 @@
+// Compatible with (Visual) Basic error codes
+
+export const ERROR_NEXT_WITHOUT_FOR = 1;
+export const ERROR_SYNTAX_ERROR = 2;
+export const ERROR_RETURN_WITHOUT_GOSUB = 3;
+export const ERROR_OUT_OF_DATA = 4;
+export const ERROR_ILLEGAL_CALL = 5;
+export const ERROR_OVERFLOW = 6;
+export const ERROR_OUT_OF_MEMORY = 7;
+export const ERROR_LABEL_NOT_DEFINED = 8;
+export const ERROR_SUBSCRIPT_OUT_OF_RANGE = 9;
+export const ERROR_DUPLICATE_DEFINITION = 10;
+export const ERROR_DIVISION_BY_ZERO = 11;
+
+export const ERROR_TYPE_MISMATCH = 13;
+export const ERROR_OUT_OF_STRING_SPACE = 14;
+
+export const ERROR_FORMULA_TOO_COMPLEX = 16;
+
+export const ERROR_FUNCTION_NOT_DEFINED = 18;
+export const ERROR_NO_RESUME = 19;
+export const ERROR_RESUME_WITHOUT_ERROR = 20;
+
+export const ERROR_FOR_WITHOUT_NEXT = 26;
+
+export const ERROR_WHILE_WITHOUT_WEND = 29;
+export const ERROR_WEND_WITHOUT_WHILE = 30;
+// Original
+export const ERROR_DO_WITHOUT_LOOP = 31;
+// Original
+export const ERROR_LOOP_WITHOUT_DO = 32;
+
+export const ERROR_DUPLICATE_LABEL = 33;
+
+export const ERROR_SUBPROGRAM_NOT_DEFINED = 35;
+
+export const ERROR_ARGUMENT_COUNT_MISMATCH = 37;
+
+// Object variable or With Block variable not set
+export const ERROR_OBJECT_NOT_SET = 91;
+
+export const ERROR_SET_NOT_SUPPORTED = 383;
+
+export const ERROR_ARGUMENT_NOT_OPTIONAL = 449;
+
+// WeBASIC original error codes
+
+export const ERROR_OVERLOAD_RESOLUTION_FAILED = 10001;
+
+export const WEBASIC_ERROR_MSGS: Record<number, string> = {};
+
+WEBASIC_ERROR_MSGS[0] = 'エラーはありません。';
+WEBASIC_ERROR_MSGS[ERROR_NEXT_WITHOUT_FOR] =
+  'Next に対応する For がありません。';
+WEBASIC_ERROR_MSGS[ERROR_SYNTAX_ERROR] = '構文エラーです。';
+WEBASIC_ERROR_MSGS[ERROR_RETURN_WITHOUT_GOSUB] =
+  'Return に対応する GoSub がありません。';
+WEBASIC_ERROR_MSGS[ERROR_OUT_OF_DATA] = '';
+WEBASIC_ERROR_MSGS[ERROR_ILLEGAL_CALL] = '関数の呼び出しが不正です。';
+WEBASIC_ERROR_MSGS[ERROR_OVERFLOW] = 'オーバーフローしました。';
+WEBASIC_ERROR_MSGS[ERROR_OUT_OF_MEMORY] = 'メモリが不足しています。';
+WEBASIC_ERROR_MSGS[ERROR_LABEL_NOT_DEFINED] = '行ラベルが定義されていません。';
+WEBASIC_ERROR_MSGS[ERROR_SUBSCRIPT_OUT_OF_RANGE] =
+  'インデックスが有効範囲にありません。';
+WEBASIC_ERROR_MSGS[ERROR_DUPLICATE_DEFINITION] = '二重に定義されています。';
+WEBASIC_ERROR_MSGS[ERROR_DIVISION_BY_ZERO] = '0 で除算しました。';
+WEBASIC_ERROR_MSGS[ERROR_TYPE_MISMATCH] = '型が一致しません。';
+WEBASIC_ERROR_MSGS[ERROR_OUT_OF_STRING_SPACE] = '文字列領域が不足しています。';
+WEBASIC_ERROR_MSGS[ERROR_FORMULA_TOO_COMPLEX] = '式が複雑すぎます。';
+WEBASIC_ERROR_MSGS[ERROR_FUNCTION_NOT_DEFINED] = '関数が定義されていません。';
+WEBASIC_ERROR_MSGS[ERROR_DO_WITHOUT_LOOP] = 'Loop に対する Do がありません。';
+WEBASIC_ERROR_MSGS[ERROR_LOOP_WITHOUT_DO] = 'Do に対する Loop がありません。';
+WEBASIC_ERROR_MSGS[ERROR_SUBPROGRAM_NOT_DEFINED] =
+  'Sub または Function が定義されていません。';
+WEBASIC_ERROR_MSGS[ERROR_ARGUMENT_COUNT_MISMATCH] =
+  '引数の数が一致していません。';
+WEBASIC_ERROR_MSGS[ERROR_OBJECT_NOT_SET] =
+  'オブジェクト変数が設定されていません。';
+WEBASIC_ERROR_MSGS[ERROR_SET_NOT_SUPPORTED] =
+  '値の設定はサポートされません。読み取り専用のプロパティです。';
+WEBASIC_ERROR_MSGS[ERROR_ARGUMENT_NOT_OPTIONAL] = '引数は省略できません。';
+
+WEBASIC_ERROR_MSGS[ERROR_OVERLOAD_RESOLUTION_FAILED] =
+  'オーバーロードの解決に失敗しました。';
+
+WEBASIC_ERROR_MSGS[ERROR_NO_RESUME] = 'Resume がありません。';
+WEBASIC_ERROR_MSGS[ERROR_FOR_WITHOUT_NEXT] =
+  'For に対応する Next がありません。';
+WEBASIC_ERROR_MSGS[ERROR_WHILE_WITHOUT_WEND] =
+  'While に対応する Wend がありません。';
+WEBASIC_ERROR_MSGS[ERROR_WEND_WITHOUT_WHILE] =
+  'Wend に対応する While がありません。';
+WEBASIC_ERROR_MSGS[ERROR_DUPLICATE_LABEL] = '行ラベルが重複しています。';
+
+export const ERROR_MEMBER_NOT_FOUND = 438;
+WEBASIC_ERROR_MSGS[ERROR_MEMBER_NOT_FOUND] = '指定されたメンバーがありません。';
